@@ -32,36 +32,14 @@
     * `yarn add --dev babel-jest @babel/core @babel/preset-env`
     * <span dir="">Configure Babel to target your current version of Node by creating a </span>`babel.config.js`<span dir=""> file in the root of your project:</span>
 
-      <div>
-
-      `module.exports = {`
-
-      </div>
-      <div>
-
-      `    presets: [`
-
-      </div>
-      <div>
-
-      `        ["@babel/preset-env", { targets: { node: "current" } }],`
-
-      </div>
-      <div>
-
-      `        "@babel/preset-react",`
-
-      </div>
-      <div>
-
-      `    ],`
-
-      </div>
-      <div>
-
-      `};`
-
-      </div>
+      ```
+      module.exports = {
+          presets: [
+              ["@babel/preset-env", { targets: { node: "current" } }],
+              "@babel/preset-react",
+          ],
+      };
+      ```
 
 ## Update NODE JS
 
